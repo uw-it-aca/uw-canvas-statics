@@ -1,3 +1,5 @@
+/*jslint browser: true, plusplus: true */
+/*jshint esversion: 11 */
 
 ////////////////////////////////////////////////////
 // DESIGNPLUS CONFIG                            //
@@ -20,7 +22,7 @@ window.DpConfig = window.DpConfig || {
     excludedModules: [],
     includedModules: [],
     lang: 'en',
-}
+};
 
 // Merge with any extended configurations
 if (window.DpExtended) {
